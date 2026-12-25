@@ -26,5 +26,3 @@ source C:/cognevance_EnterpriseBIDatabase/sql/06_forecast.sql
 ```
 Optional (Python and matplotlib): `python scripts/export_and_dashboard.py -u root -pYOURPASSWORD`, run from this folder.
 
-## Author
-Your Name
